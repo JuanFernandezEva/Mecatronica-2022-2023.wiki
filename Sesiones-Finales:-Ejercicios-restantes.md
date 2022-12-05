@@ -1,0 +1,2 @@
+En el momento que se creó esta entrada, estoy trabajando en el proyecto final, ya que tenía tiempo para hacer cosas, decidí hacer los retos de FreeCAD que me faltaban por hacer: El castillo, el anillo con forma de diablillo y la pieza de marcianito de space invaders.
+Ninguno resultó complicado pero requería más tiempo que otros retos.
